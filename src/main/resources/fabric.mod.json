@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kristal",
+  "version": "${version}",
+  "name": "Kristal",
+  "description": "Tek oyunculu dunyada konan end kristalini hemen kirar.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.kristal.Kristal"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
